@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiz Copilot</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="slot">
+<main id="dash">
+  <header>
+    <div class="brand">
+      <span class="logo" aria-hidden="true">✦</span>
+      <div>
+        <h1>Quiz Copilot</h1>
+        <p class="tag">AI study assistant</p>
+      </div>
+    </div>
+    <span id="status" role="status">Not sharing</span>
+  </header>
+  <div class="bar">
+    <button id="share">Share quiz tab</button>
+    <button id="analyze" class="primary" disabled title="Shortcut: A">Analyze</button>
+    <button id="float" title="Keep on top (Chrome / Edge)">Float</button>
+  </div>
+  <p id="notice" hidden></p>
+  <section id="result" class="card" hidden>
+    <h2 id="question"></h2>
+    <p id="kind" class="muted"></p>
+    <ol id="options"></ol>
+    <div id="answerBox">
+      <p class="label">Suggested answer</p>
+      <p id="answer"></p>
+      <p><span id="confidence"></span></p>
+      <p id="explanation"></p>
+    </div>
+    <button id="confirm" class="primary" disabled>Confirm my choice</button>
+    <p id="confirmed" hidden></p>
+    <p id="meta" class="muted"></p>
+  </section>
+  <section id="empty" class="card">
+    <div class="orb" aria-hidden="true">?</div>
+    <h2>Ready when you are</h2>
+    <ol class="steps">
+      <li>Share your quiz tab</li>
+      <li>Press Analyze when a question shows</li>
+      <li>Check it, then answer in the quiz</li>
+    </ol>
+  </section>
+  <p class="muted foot">Suggestions can be wrong. You tap the answer in the quiz yourself.</p>
+</main>
+</div>
+<video id="video" muted playsinline></video>
+<script src="/app.js"></script>
+</body>
+</html>
